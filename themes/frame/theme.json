@@ -1,0 +1,2 @@
+{ "name": "Orange frame", "order": 10, "layout": "frame", "showLogo": true,
+  "colors": { "accent": "orange", "title": "white", "label": "gray", "value": "white", "dim": "dim", "good": "green", "warn": "yellow", "bad": "red" } }

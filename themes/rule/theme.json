@@ -1,0 +1,2 @@
+{ "name": "Green rule", "order": 30, "layout": "rule", "showLogo": true,
+  "colors": { "accent": "green", "title": "white", "label": "gray", "value": "white", "dim": "dim", "good": "green", "warn": "yellow", "bad": "red" } }

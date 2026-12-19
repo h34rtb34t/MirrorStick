@@ -1,0 +1,2 @@
+{ "name": "Aurora (custom banner)", "order": 60, "layout": "custom", "showLogo": true,
+  "colors": { "accent": "#4cc3dd", "title": "#ffffff", "label": "#8a9aa5", "value": "#e8edef", "dim": "#5b666d", "good": "#5fe08a", "warn": "#f0c040", "bad": "#ff6b6b" } }

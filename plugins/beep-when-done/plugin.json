@@ -1,0 +1,2 @@
+{ "id": "beep-when-done", "name": "Beep when done", "version": "1.0.0", "minVersion": "0.1.0",
+  "description": "Example: a short beep when a sync finishes, a low one when it fails" }

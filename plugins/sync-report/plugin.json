@@ -1,0 +1,2 @@
+{ "id": "sync-report", "name": "Sync report", "version": "1.0.0", "minVersion": "0.1.0",
+  "description": "Example: writes a Markdown report of every sync into the archive folder" }

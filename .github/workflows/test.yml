@@ -1,0 +1,18 @@
+name: tests
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install 7-Zip (pinned checksums)
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File tools\Install-7zip.ps1
+      - name: Tests (PowerShell 7 and Windows PowerShell 5.1)
+        shell: pwsh
+        run: pwsh -NoProfile -File tests\run-all.ps1
+      - name: Privacy scan
+        shell: pwsh
+        run: pwsh -NoProfile -File tools\leak-scan.ps1 -Path .

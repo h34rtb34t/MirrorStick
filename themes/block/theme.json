@@ -1,0 +1,2 @@
+{ "name": "Yellow block", "order": 40, "layout": "block", "showLogo": true,
+  "colors": { "accent": "yellow", "title": "white", "label": "gray", "value": "white", "dim": "dim", "good": "green", "warn": "yellow", "bad": "red" } }

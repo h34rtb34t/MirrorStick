@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "appName": "MirrorStick",
+  "companyName": "",
+  "tagline": "one-way mirror with a safety archive",
+  "source": { "path": "D:\\Work\\Projects", "requireNetworkDrive": false, "pinServer": false },
+  "storage": { "root": "", "copyFolder": "Mirror", "archiveFolder": "_archive" },
+  "archive": { "encrypt": true, "passwordMode": "prompt", "password": "", "compression": 1, "batchMB": 3500 },
+  "safety": { "minPercent": 80 },
+  "sync": { "threads": 8 },
+  "logo": { "enabled": false, "file": "", "darkToLight": false },
+  "theme": "frame",
+  "guard": { "enabled": false, "recordVisits": false, "title": "STOP", "message": "This machine is not registered.", "visitFields": ["time", "computer", "user", "reason"] },
+  "plugins": { "enabled": [] },
+  "tools": { "sevenZip": "" }
+}

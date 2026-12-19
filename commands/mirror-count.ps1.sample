@@ -1,0 +1,10 @@
+<#
+.SYNOPSIS
+Counts the files in the mirror.
+#>
+function mirror-count {
+    $p = (Get-MSPaths).Mirror
+    if (-not (Test-Path -LiteralPath $p)) { Write-MSLine '  The mirror is not on disk yet.' 'warn'; return }
+    $n = (Get-ChildItem -LiteralPath $p -Recurse -File -ErrorAction SilentlyContinue | Measure-Object).Count
+    Write-MSLine ('  ' + $n + ' file(s) in the mirror') 'good'
+}
